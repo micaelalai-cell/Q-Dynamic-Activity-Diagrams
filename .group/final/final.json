@@ -1,0 +1,25 @@
+{
+  "protocol_version": "0.1",
+  "group_id": "Q",
+  "canonical_branch": "main",
+  "canonical_commit": "bd066a490ec43ddff17d72ae139cb7b9d7d2e1c4",
+  "report_file": ".group/final/final_report.md",
+  "initiated_by": "P03",
+  "created_at": "2026-12-04T06:15:45.358243Z",
+  "status": "completed_with_known_limitations",
+  "known_limitations": [
+    "Heuristic layout does not guarantee globally optimal crossing reduction.",
+    "Nested swimlanes, pinned positions and concurrent editing are not fully supported.",
+    "Geometry and Windows reserved filename validation remain incomplete."
+  ],
+  "human_confirmation": {
+    "candidate_id": "E-20261204T061002Z-P03-e37185948e",
+    "canonical_commit": "bd066a490ec43ddff17d72ae139cb7b9d7d2e1c4",
+    "report_sha256": "90c8d85875c1c3223bbb4e21dbebf5708ff46eeedb4f734b8c4b46966d6f570a",
+    "confirmed_by": "P03",
+    "kind": "interactive_human_attestation",
+    "confirmed_at": "2026-12-04T06:15:42.770065Z",
+    "statement": "Operator explicitly confirmed the displayed candidate and report hash."
+  },
+  "evidence_mode": "real"
+}
