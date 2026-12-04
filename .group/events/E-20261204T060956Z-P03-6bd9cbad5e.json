@@ -1,0 +1,43 @@
+{
+  "protocol_version": "0.1",
+  "event_id": "E-20261204T060956Z-P03-6bd9cbad5e",
+  "event_type": "test_result",
+  "group_id": "Q",
+  "person_id": "P03",
+  "created_at": "2026-12-04T06:09:56.002219Z",
+  "related_events": [],
+  "scope": "canonical_final",
+  "commit": "bd066a490ec43ddff17d72ae139cb7b9d7d2e1c4",
+  "commands": [
+    "[\"C:\\\\Users\\\\micae\\\\AppData\\\\Local\\\\pipx\\\\pipx\\\\venvs\\\\groupctl\\\\Scripts\\\\python.exe\", \"-m\", \"unittest\", \"discover\", \"-s\", \"tests\", \"-v\"]"
+  ],
+  "automated_result": "pass",
+  "passed": 18,
+  "failed": 0,
+  "skipped": 0,
+  "human_checks_required": [],
+  "summary": "Automated validation: pass",
+  "command_results": [
+    {
+      "argv": [
+        "C:\\Users\\micae\\AppData\\Local\\pipx\\pipx\\venvs\\groupctl\\Scripts\\python.exe",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-v"
+      ],
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": "test_example_graphs (test_editor_assets.EditorAssetTests.test_example_graphs) ... ok\ntest_html_assets_exist (test_editor_assets.EditorAssetTests.test_html_assets_exist) ... ok\ntest_required_controls (test_editor_assets.EditorAssetTests.test_required_controls) ... ok\ntest_server_source_compiles (test_editor_assets.EditorAssetTests.test_server_source_compiles) ... ok\ntest_existing_ten_cases (test_layout_api.LayoutAPITests.test_existing_ten_cases) ... ok\ntest_laneless_and_empty (test_layout_api.LayoutAPITests.test_laneless_and_empty) ... ok\ntest_modes_and_determinism (test_layout_api.LayoutAPITests.test_modes_and_determinism) ... ok\ntest_saved_layout_guard (test_layout_api.LayoutAPITests.test_saved_layout_guard) ... ok\ntest_validation (test_layout_api.LayoutAPITests.test_validation) ... ok\ntest_variable_sizes_and_long_edge (test_layout_api.LayoutAPITests.test_variable_sizes_and_long_edge) ... ok\ntest_absent_file (test_storage.StorageTests.test_absent_file) ... ok\ntest_duplicate_node_rejected (test_storage.StorageTests.test_duplicate_node_rejected) ... ok\ntest_edit_and_new_elements_persist (test_storage.StorageTests.test_edit_and_new_elements_persist) ... ok\ntest_invalid_graph_rejected (test_storage.StorageTests.test_invalid_graph_rejected) ... ok\ntest_invalid_json_rejected (test_storage.StorageTests.test_invalid_json_rejected) ... ok\ntest_path_traversal_rejected (test_storage.StorageTests.test_path_traversal_rejected) ... ok\ntest_roundtrip_preserves_layout (test_storage.StorageTests.test_roundtrip_preserves_layout) ... ok\ntest_unicode_and_extension_preserved (test_storage.StorageTests.test_unicode_and_extension_preserved) ... ok\n\n----------------------------------------------------------------------\nRan 18 tests in 6.669s\n\nOK\n",
+      "counts": [
+        18,
+        0,
+        0
+      ],
+      "evidence_state": "pass"
+    }
+  ],
+  "validation_issues": []
+}
