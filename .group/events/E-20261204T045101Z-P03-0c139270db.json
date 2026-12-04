@@ -1,0 +1,43 @@
+{
+  "protocol_version": "0.1",
+  "event_id": "E-20261204T045101Z-P03-0c139270db",
+  "event_type": "test_result",
+  "group_id": "Q",
+  "person_id": "P03",
+  "created_at": "2026-12-04T04:51:01.248420Z",
+  "related_events": [],
+  "scope": "C-P01-80596cb052",
+  "commit": "d95c2704eee18dd6a99044daeb5b8df9d9f6f2e3",
+  "commands": [
+    "[\"C:\\\\Users\\\\micae\\\\AppData\\\\Local\\\\pipx\\\\pipx\\\\venvs\\\\groupctl\\\\Scripts\\\\python.exe\", \"-m\", \"unittest\", \"discover\", \"-s\", \"tests\", \"-v\"]"
+  ],
+  "automated_result": "pass",
+  "passed": 6,
+  "failed": 0,
+  "skipped": 0,
+  "human_checks_required": [],
+  "summary": "Automated validation: pass",
+  "command_results": [
+    {
+      "argv": [
+        "C:\\Users\\micae\\AppData\\Local\\pipx\\pipx\\venvs\\groupctl\\Scripts\\python.exe",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-v"
+      ],
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": "test_existing_ten_cases (test_layout_api.LayoutAPITests.test_existing_ten_cases) ... ok\ntest_laneless_and_empty (test_layout_api.LayoutAPITests.test_laneless_and_empty) ... ok\ntest_modes_and_determinism (test_layout_api.LayoutAPITests.test_modes_and_determinism) ... ok\ntest_saved_layout_guard (test_layout_api.LayoutAPITests.test_saved_layout_guard) ... ok\ntest_validation (test_layout_api.LayoutAPITests.test_validation) ... ok\ntest_variable_sizes_and_long_edge (test_layout_api.LayoutAPITests.test_variable_sizes_and_long_edge) ... ok\n\n----------------------------------------------------------------------\nRan 6 tests in 6.766s\n\nOK\n",
+      "counts": [
+        6,
+        0,
+        0
+      ],
+      "evidence_state": "pass"
+    }
+  ],
+  "validation_issues": []
+}
