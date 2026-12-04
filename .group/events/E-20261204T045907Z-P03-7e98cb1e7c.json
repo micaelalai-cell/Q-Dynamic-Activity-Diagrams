@@ -1,0 +1,48 @@
+{
+  "protocol_version": "0.1",
+  "event_id": "E-20261204T045907Z-P03-7e98cb1e7c",
+  "event_type": "integration_result",
+  "group_id": "Q",
+  "person_id": "P03",
+  "created_at": "2026-12-04T04:59:07.842120Z",
+  "related_events": [
+    "E-20261204T035007Z-P01-fdb58c1c1e"
+  ],
+  "change_id": "C-P01-80596cb052",
+  "target_branch": "people/P03/storage",
+  "result": "success",
+  "merge_commit": "54c0997241b041912f3c3ce3d806fb5d77d49de8",
+  "conflicts": [],
+  "conflict_resolution_summary": "No unresolved conflicts remain. Shared agent configuration files have identical contents.",
+  "verification": {
+    "build": "not_applicable",
+    "tests": "pass",
+    "semantic_review": "pass"
+  },
+  "summary": "Layout and storage modules are compatible within the tested scope. All 14 existing tests passed, and all three layout modes passed JSON persistence roundtrip checks in a separate verification environment.",
+  "validation": {
+    "automated_result": "pass",
+    "results": [
+      {
+        "argv": [
+          "C:\\Users\\micae\\AppData\\Local\\pipx\\pipx\\venvs\\groupctl\\Scripts\\python.exe",
+          "-m",
+          "unittest",
+          "discover",
+          "-s",
+          "tests",
+          "-v"
+        ],
+        "exit_code": 0,
+        "stdout": "",
+        "stderr": "test_existing_ten_cases (test_layout_api.LayoutAPITests.test_existing_ten_cases) ... ok\ntest_laneless_and_empty (test_layout_api.LayoutAPITests.test_laneless_and_empty) ... ok\ntest_modes_and_determinism (test_layout_api.LayoutAPITests.test_modes_and_determinism) ... ok\ntest_saved_layout_guard (test_layout_api.LayoutAPITests.test_saved_layout_guard) ... ok\ntest_validation (test_layout_api.LayoutAPITests.test_validation) ... ok\ntest_variable_sizes_and_long_edge (test_layout_api.LayoutAPITests.test_variable_sizes_and_long_edge) ... ok\ntest_absent_file (test_storage.StorageTests.test_absent_file) ... ok\ntest_duplicate_node_rejected (test_storage.StorageTests.test_duplicate_node_rejected) ... ok\ntest_edit_and_new_elements_persist (test_storage.StorageTests.test_edit_and_new_elements_persist) ... ok\ntest_invalid_graph_rejected (test_storage.StorageTests.test_invalid_graph_rejected) ... ok\ntest_invalid_json_rejected (test_storage.StorageTests.test_invalid_json_rejected) ... ok\ntest_path_traversal_rejected (test_storage.StorageTests.test_path_traversal_rejected) ... ok\ntest_roundtrip_preserves_layout (test_storage.StorageTests.test_roundtrip_preserves_layout) ... ok\ntest_unicode_and_extension_preserved (test_storage.StorageTests.test_unicode_and_extension_preserved) ... ok\n\n----------------------------------------------------------------------\nRan 14 tests in 7.286s\n\nOK\n",
+        "counts": [
+          14,
+          0,
+          0
+        ],
+        "evidence_state": "pass"
+      }
+    ]
+  }
+}
