@@ -1,0 +1,85 @@
+{
+  "protocol_version": "0.1",
+  "event_id": "E-20261204T035007Z-P01-fdb58c1c1e",
+  "event_type": "change_published",
+  "group_id": "Q",
+  "person_id": "P01",
+  "created_at": "2026-12-04T03:50:07.335203Z",
+  "related_events": [],
+  "change_id": "C-P01-80596cb052",
+  "branch": "people/P01/layout",
+  "commit": "d95c2704eee18dd6a99044daeb5b8df9d9f6f2e3",
+  "summary": "Implement smart initial activity diagram layout engine with unified Python API, swimlane optimization, orthogonal routing, dummy nodes, performance optimization and automated tests.",
+  "base_commit": "0d6ba60e2c9532ec3dbfb7e4775d7e8abc99deea",
+  "files_changed": [
+    ".agents/skills/group-collaboration/SKILL.md",
+    ".agents/skills/group-collaboration/references/commands.md",
+    ".claude/skills/group-collaboration/SKILL.md",
+    ".claude/skills/group-collaboration/references/commands.md",
+    ".gemini/skills/group-collaboration/SKILL.md",
+    ".gemini/skills/group-collaboration/references/commands.md",
+    "AGENTS.md",
+    "AGENT_COLLABORATION.md",
+    "CLAUDE.md",
+    "GEMINI.md",
+    "LAYOUT_API_DRAFT.md",
+    "api_example.json",
+    "api_layout_result.json",
+    "balanced_layout.py",
+    "balanced_test.py",
+    "coordinate_assignment.py",
+    "crossing_optimizer.py",
+    "demo_layout_api.py",
+    "dummy_layout.py",
+    "dummy_test.py",
+    "edge_router.py",
+    "graph_analysis.py",
+    "lane_optimizer.py",
+    "layout_api.py",
+    "layout_engine.py",
+    "layout_preview.py",
+    "metrics.py",
+    "quality_preview.py",
+    "routing_preview.py",
+    "stress_test.py",
+    "tests/test_layout_api.py"
+  ],
+  "interface_changes": [
+    "Provide auto_layout(graph, mode='balanced', force=False) through layout_api.py.",
+    "Use camelCase JSON with node coordinates, swimlanes, sourcePort, targetPort and waypoints."
+  ],
+  "tests_run": [
+    "[\"C:\\\\Users\\\\micae\\\\AppData\\\\Local\\\\pipx\\\\pipx\\\\venvs\\\\groupctl\\\\Scripts\\\\python.exe\", \"-m\", \"unittest\", \"discover\", \"-s\", \"tests\", \"-v\"]"
+  ],
+  "known_issues": [
+    "Heuristic layout does not guarantee globally optimal edge crossing reduction.",
+    "Nested swimlanes, pinned positions and incremental obstacle-aware rerouting are not yet supported.",
+    "Large-scale performance and full editor-storage integration have not yet been validated."
+  ],
+  "proposed_for_integration": true,
+  "validation": {
+    "automated_result": "pass",
+    "results": [
+      {
+        "argv": [
+          "C:\\Users\\micae\\AppData\\Local\\pipx\\pipx\\venvs\\groupctl\\Scripts\\python.exe",
+          "-m",
+          "unittest",
+          "discover",
+          "-s",
+          "tests",
+          "-v"
+        ],
+        "exit_code": 0,
+        "stdout": "",
+        "stderr": "test_existing_ten_cases (test_layout_api.LayoutAPITests.test_existing_ten_cases) ... ok\ntest_laneless_and_empty (test_layout_api.LayoutAPITests.test_laneless_and_empty) ... ok\ntest_modes_and_determinism (test_layout_api.LayoutAPITests.test_modes_and_determinism) ... ok\ntest_saved_layout_guard (test_layout_api.LayoutAPITests.test_saved_layout_guard) ... ok\ntest_validation (test_layout_api.LayoutAPITests.test_validation) ... ok\ntest_variable_sizes_and_long_edge (test_layout_api.LayoutAPITests.test_variable_sizes_and_long_edge) ... ok\n\n----------------------------------------------------------------------\nRan 6 tests in 6.161s\n\nOK\n",
+        "counts": [
+          6,
+          0,
+          0
+        ],
+        "evidence_state": "pass"
+      }
+    ]
+  }
+}

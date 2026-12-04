@@ -1,0 +1,68 @@
+{
+  "protocol_version": "0.1",
+  "event_id": "E-20261204T041856Z-P03-7e44c1ec4d",
+  "event_type": "change_published",
+  "group_id": "Q",
+  "person_id": "P03",
+  "created_at": "2026-12-04T04:18:56.278252Z",
+  "related_events": [],
+  "change_id": "C-P03-b0831f46c0",
+  "branch": "people/P03/storage",
+  "commit": "17c0174d2f4d9e88ec167d0fe5093012db9e186d",
+  "summary": "Implement JSON persistence, atomic saving, layout restoration, graph validation and automated storage tests.",
+  "base_commit": "0d6ba60e2c9532ec3dbfb7e4775d7e8abc99deea",
+  "files_changed": [
+    ".agents/skills/group-collaboration/SKILL.md",
+    ".agents/skills/group-collaboration/references/commands.md",
+    ".claude/skills/group-collaboration/SKILL.md",
+    ".claude/skills/group-collaboration/references/commands.md",
+    ".gemini/skills/group-collaboration/SKILL.md",
+    ".gemini/skills/group-collaboration/references/commands.md",
+    "AGENTS.md",
+    "AGENT_COLLABORATION.md",
+    "CLAUDE.md",
+    "GEMINI.md",
+    "STORAGE_API_DRAFT.md",
+    "fixtures/api_example.json",
+    "fixtures/api_layout_result.json",
+    "storage.py",
+    "tests/test_storage.py"
+  ],
+  "interface_changes": [
+    "Provide save_diagram, load_diagram and validate_diagram in storage.py.",
+    "Preserve camelCase diagram data, manual layout and extension fields without invoking auto_layout."
+  ],
+  "tests_run": [
+    "[\"C:\\\\Users\\\\micae\\\\AppData\\\\Local\\\\pipx\\\\pipx\\\\venvs\\\\groupctl\\\\Scripts\\\\python.exe\", \"-m\", \"unittest\", \"discover\", \"-s\", \"tests\", \"-v\"]"
+  ],
+  "known_issues": [
+    "Diagram IDs must follow the current restricted ASCII filename format; Windows reserved names are not fully validated.",
+    "Full geometry validation, concurrent editing and editor integration remain unverified."
+  ],
+  "proposed_for_integration": true,
+  "validation": {
+    "automated_result": "pass",
+    "results": [
+      {
+        "argv": [
+          "C:\\Users\\micae\\AppData\\Local\\pipx\\pipx\\venvs\\groupctl\\Scripts\\python.exe",
+          "-m",
+          "unittest",
+          "discover",
+          "-s",
+          "tests",
+          "-v"
+        ],
+        "exit_code": 0,
+        "stdout": "",
+        "stderr": "test_absent_file (test_storage.StorageTests.test_absent_file) ... ok\ntest_duplicate_node_rejected (test_storage.StorageTests.test_duplicate_node_rejected) ... ok\ntest_edit_and_new_elements_persist (test_storage.StorageTests.test_edit_and_new_elements_persist) ... ok\ntest_invalid_graph_rejected (test_storage.StorageTests.test_invalid_graph_rejected) ... ok\ntest_invalid_json_rejected (test_storage.StorageTests.test_invalid_json_rejected) ... ok\ntest_path_traversal_rejected (test_storage.StorageTests.test_path_traversal_rejected) ... ok\ntest_roundtrip_preserves_layout (test_storage.StorageTests.test_roundtrip_preserves_layout) ... ok\ntest_unicode_and_extension_preserved (test_storage.StorageTests.test_unicode_and_extension_preserved) ... ok\n\n----------------------------------------------------------------------\nRan 8 tests in 0.018s\n\nOK\n",
+        "counts": [
+          8,
+          0,
+          0
+        ],
+        "evidence_state": "pass"
+      }
+    ]
+  }
+}
