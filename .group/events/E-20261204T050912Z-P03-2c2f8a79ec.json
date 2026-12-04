@@ -1,0 +1,48 @@
+{
+  "protocol_version": "0.1",
+  "event_id": "E-20261204T050912Z-P03-2c2f8a79ec",
+  "event_type": "integration_result",
+  "group_id": "Q",
+  "person_id": "P03",
+  "created_at": "2026-12-04T05:09:12.455007Z",
+  "related_events": [
+    "E-20261204T044155Z-P02-0982b43a0a"
+  ],
+  "change_id": "C-P02-0b68097f45",
+  "target_branch": "people/P03/storage",
+  "result": "success",
+  "merge_commit": "65569a7497a5f00d4bcffe5ef2c24f1d69a940e7",
+  "conflicts": [],
+  "conflict_resolution_summary": "No unresolved merge conflicts remain.",
+  "verification": {
+    "build": "not_applicable",
+    "tests": "pass",
+    "semantic_review": "pass"
+  },
+  "summary": "Successfully integrated layout, editor and storage modules. All 18 automated tests passed. Flask launched successfully. P03 reported all 14 manual acceptance checks passed, including node dragging, swimlane reordering, edge editing, creation, saving and reopening without regenerating layout.",
+  "validation": {
+    "automated_result": "pass",
+    "results": [
+      {
+        "argv": [
+          "C:\\Users\\micae\\AppData\\Local\\pipx\\pipx\\venvs\\groupctl\\Scripts\\python.exe",
+          "-m",
+          "unittest",
+          "discover",
+          "-s",
+          "tests",
+          "-v"
+        ],
+        "exit_code": 0,
+        "stdout": "",
+        "stderr": "test_example_graphs (test_editor_assets.EditorAssetTests.test_example_graphs) ... ok\ntest_html_assets_exist (test_editor_assets.EditorAssetTests.test_html_assets_exist) ... ok\ntest_required_controls (test_editor_assets.EditorAssetTests.test_required_controls) ... ok\ntest_server_source_compiles (test_editor_assets.EditorAssetTests.test_server_source_compiles) ... ok\ntest_existing_ten_cases (test_layout_api.LayoutAPITests.test_existing_ten_cases) ... ok\ntest_laneless_and_empty (test_layout_api.LayoutAPITests.test_laneless_and_empty) ... ok\ntest_modes_and_determinism (test_layout_api.LayoutAPITests.test_modes_and_determinism) ... ok\ntest_saved_layout_guard (test_layout_api.LayoutAPITests.test_saved_layout_guard) ... ok\ntest_validation (test_layout_api.LayoutAPITests.test_validation) ... ok\ntest_variable_sizes_and_long_edge (test_layout_api.LayoutAPITests.test_variable_sizes_and_long_edge) ... ok\ntest_absent_file (test_storage.StorageTests.test_absent_file) ... ok\ntest_duplicate_node_rejected (test_storage.StorageTests.test_duplicate_node_rejected) ... ok\ntest_edit_and_new_elements_persist (test_storage.StorageTests.test_edit_and_new_elements_persist) ... ok\ntest_invalid_graph_rejected (test_storage.StorageTests.test_invalid_graph_rejected) ... ok\ntest_invalid_json_rejected (test_storage.StorageTests.test_invalid_json_rejected) ... ok\ntest_path_traversal_rejected (test_storage.StorageTests.test_path_traversal_rejected) ... ok\ntest_roundtrip_preserves_layout (test_storage.StorageTests.test_roundtrip_preserves_layout) ... ok\ntest_unicode_and_extension_preserved (test_storage.StorageTests.test_unicode_and_extension_preserved) ... ok\n\n----------------------------------------------------------------------\nRan 18 tests in 6.615s\n\nOK\n",
+        "counts": [
+          18,
+          0,
+          0
+        ],
+        "evidence_state": "pass"
+      }
+    ]
+  }
+}

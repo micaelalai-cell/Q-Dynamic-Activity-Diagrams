@@ -1,0 +1,43 @@
+{
+  "protocol_version": "0.1",
+  "event_id": "E-20261204T044331Z-P02-f80cf03235",
+  "event_type": "test_result",
+  "group_id": "Q",
+  "person_id": "P02",
+  "created_at": "2026-12-04T04:43:31.413156Z",
+  "related_events": [],
+  "scope": "C-P02-0b68097f45",
+  "commit": "590f3476df651f7204a86eaded1f1b29c8014388",
+  "commands": [
+    "[\"C:\\\\Users\\\\micae\\\\AppData\\\\Local\\\\pipx\\\\pipx\\\\venvs\\\\groupctl\\\\Scripts\\\\python.exe\", \"-m\", \"unittest\", \"discover\", \"-s\", \"tests\", \"-v\"]"
+  ],
+  "automated_result": "pass",
+  "passed": 4,
+  "failed": 0,
+  "skipped": 0,
+  "human_checks_required": [],
+  "summary": "Automated validation: pass",
+  "command_results": [
+    {
+      "argv": [
+        "C:\\Users\\micae\\AppData\\Local\\pipx\\pipx\\venvs\\groupctl\\Scripts\\python.exe",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-v"
+      ],
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": "test_example_graphs (test_editor_assets.EditorAssetTests.test_example_graphs) ... ok\ntest_html_assets_exist (test_editor_assets.EditorAssetTests.test_html_assets_exist) ... ok\ntest_required_controls (test_editor_assets.EditorAssetTests.test_required_controls) ... ok\ntest_server_source_compiles (test_editor_assets.EditorAssetTests.test_server_source_compiles) ... ok\n\n----------------------------------------------------------------------\nRan 4 tests in 0.006s\n\nOK\n",
+      "counts": [
+        4,
+        0,
+        0
+      ],
+      "evidence_state": "pass"
+    }
+  ],
+  "validation_issues": []
+}
