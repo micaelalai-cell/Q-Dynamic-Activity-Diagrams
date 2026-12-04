@@ -1,0 +1,27 @@
+{
+  "protocol_version": "0.1",
+  "event_id": "E-20261204T061002Z-P03-e37185948e",
+  "event_type": "final_candidate",
+  "group_id": "Q",
+  "person_id": "P03",
+  "created_at": "2026-12-04T06:10:02.774463Z",
+  "related_events": [
+    "E-20261204T060956Z-P03-6bd9cbad5e"
+  ],
+  "canonical_commit": "bd066a490ec43ddff17d72ae139cb7b9d7d2e1c4",
+  "candidate_report_path": ".group/final/candidate.md",
+  "test_evidence": [
+    "E-20261204T060956Z-P03-6bd9cbad5e"
+  ],
+  "known_issues": [
+    "Heuristic layout does not guarantee globally optimal crossing reduction.",
+    "Nested swimlanes, pinned positions and concurrent editing are not fully supported.",
+    "Geometry and Windows reserved filename validation remain incomplete."
+  ],
+  "report_sha256": "90c8d85875c1c3223bbb4e21dbebf5708ff46eeedb4f734b8c4b46966d6f570a",
+  "dispositions": {},
+  "human_evidence": [
+    "P03 reported all 14 browser acceptance checks passed on integrated commit 65569a7497a5f00d4bcffe5ef2c24f1d69a940e7."
+  ],
+  "evidence_mode": "real"
+}
